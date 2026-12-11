@@ -3205,5 +3205,6 @@
   "1576425900264661054": "Magic Mirror misplaces Return Portal in regions [3.0]",
   "1577829033138200678": "[2.55.17, 3.0] Walk-Through Walls Buggy Interaction w/ Liquid",
   "1579736088115937423": "Unsafe Ground Sometimes Doesnt Work",
+  "1580402096488972339": "Step-> combo trigger does not work for solid combos in sideview.",
   "1580402972351795242": "Uncap combo trigger cooldown."
 }
