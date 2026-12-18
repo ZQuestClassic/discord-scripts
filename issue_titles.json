@@ -3208,5 +3208,6 @@
   "1580402096488972339": "Step-> combo trigger does not work for solid combos in sideview.",
   "1580402972351795242": "Uncap combo trigger cooldown.",
   "1582354240943427605": "Give the option to change the Layer of a String Portrait",
-  "1583124248304685318": "npcdata->SizeFlags  mistreated as single boolean"
+  "1583124248304685318": "npcdata->SizeFlags  mistreated as single boolean",
+  "1583268635475185765": "Frozen Generic Script stops all other Generic Scripts"
 }
