@@ -3211,5 +3211,6 @@
   "1583124248304685318": "npcdata->SizeFlags  mistreated as single boolean",
   "1583268635475185765": "Frozen Generic Script stops all other Generic Scripts",
   "1583916367466205355": "[2.55.17, 3.0] Can't swim out the bottom of sideview water",
-  "1583918581593411594": "[2.55.19] Error on writing save file"
+  "1583918581593411594": "[2.55.19] Error on writing save file",
+  "1587025457298145340": "Add Proper Custom Title Screen for Standalone Quest"
 }
