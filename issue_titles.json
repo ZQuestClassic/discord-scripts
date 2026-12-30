@@ -3065,7 +3065,7 @@
   "1533712094367846481": "consistent instance variable order",
   "1533872851738820688": "[2.55, 3.0] ZQuest silently crashes when recent quests include a non-existent drive",
   "1533914151368396921": "Magic in Blocks toggle for InitData",
-  "1534009817864339516": "New Draw Order fails to render transparency on Background layer 2",
+  "1534009817864339516": "[3.0] New Draw Order fails to render transparency on Background layer 2",
   "1534115008424837130": "use constants in annotations",
   "1534132391923159070": "SCC hex values",
   "1534145017008881745": "[Misc text in save menus] Crash on attempt to edit coordinates.",
