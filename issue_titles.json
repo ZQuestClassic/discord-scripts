@@ -3213,5 +3213,6 @@
   "1583916367466205355": "[2.55.17, 3.0] Can't swim out the bottom of sideview water",
   "1583918581593411594": "[2.55.19] Error on writing save file",
   "1587025457298145340": "Add Proper Custom Title Screen for Standalone Quest",
-  "1587589615345471629": "Subscreen Settings / New Buttons"
+  "1587589615345471629": "Subscreen Settings / New Buttons",
+  "1588038342422044722": "Crash on deleting enemy via it`s own script on 1st 4 frames."
 }
