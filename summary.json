@@ -51782,5 +51782,67 @@
         }
       }
     }
+  },
+  {
+    "date": "2027-01-02T04:08:36.350514",
+    "channels": {
+      "bugs": {
+        "total": 1897,
+        "status": {
+          "closed": 1595,
+          "open": 283,
+          "pending": 19
+        },
+        "tags": {
+          "Closed": 1585,
+          "Fixed": 1220,
+          "Solved (No Bug)": 198,
+          "Open": 283,
+          "Low Priority": 28,
+          "Duplicate": 57,
+          "Deathrider": 20,
+          "Needs More Info": 47,
+          "High Priority": 8,
+          "Crash": 29,
+          "Emily": 9,
+          "Needs Backport": 10,
+          "Connor": 9,
+          "Blocker": 5,
+          "Fixed: Needs Testing": 5,
+          "Denied": 13,
+          "Stale": 18,
+          "DevDiscussion": 1
+        }
+      },
+      "features": {
+        "total": 1304,
+        "status": {
+          "closed": 635,
+          "open": 548,
+          "pending": 119,
+          "unknown": 2
+        },
+        "tags": {
+          "Closed": 634,
+          "Added": 339,
+          "Open": 550,
+          "High Priority": 26,
+          "Emily": 53,
+          "Denied": 156,
+          "Difficult to add": 50,
+          "Low Priority": 111,
+          "Already Exists": 97,
+          "DevDiscussion": 2,
+          "Needs Backport": 4,
+          "Deathrider": 22,
+          "WIP": 3,
+          "Connor": 12,
+          "Needs More Info": 5,
+          "Blocker": 3,
+          "Added: Needs testing": 2,
+          "See Pins": 2
+        }
+      }
+    }
   }
 ]
